@@ -1,8 +1,12 @@
 <script lang="ts">
-	import favicon from '$lib/assets/favicon.svg';
 
 	let { children } = $props();
 </script>
+
+<!-- svelte-ignore css_unused_selector -->
+<style>
+	@import "../app.css";
+</style>
 
 <nav class="bg-amber-200 p-4 font-bold flex gap-4">
 	<a href="/">home</a>

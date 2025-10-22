@@ -3,7 +3,7 @@
 </script>
 
 <button 
-	class="font-bold text-white bg-black border-1 border-gray-800"
+	class="font-bold text-white bg-black border border-gray-800 p-2"
 	on:click={() => {
 		count++;
 		console.log(`count ${count}`);
